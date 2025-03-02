@@ -1,6 +1,6 @@
 # Sample Code
 
-```c++
+```cpp
 #include "CLIEngine_core.hpp"
 
 int main()
