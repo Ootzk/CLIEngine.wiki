@@ -8,7 +8,7 @@
 # Sample Code 1: CLIEngine logo
 
 ```cpp
-#include "CLIEngine_core.hpp"
+#include "CLIEngine/core.hpp"
 
 int main()
 {
