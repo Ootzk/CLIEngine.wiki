@@ -61,7 +61,7 @@ int main()
 This example shows that using only background color (empty text and font colors) can express clear drawing.
 
 ```cpp
-#include "CLIEngine_core.hpp"
+#include "CLIEngine/core.hpp"
 
 int main()
 {
