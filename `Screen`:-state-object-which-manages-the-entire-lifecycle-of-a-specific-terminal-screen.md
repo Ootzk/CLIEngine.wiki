@@ -236,4 +236,6 @@ int main()
 }
 ```
 
+# Result
+
 ![screen_transition](https://github.com/user-attachments/assets/665487a8-969b-40de-b1b9-e7ba8a418a0c)
