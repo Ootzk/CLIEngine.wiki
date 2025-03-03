@@ -27,7 +27,7 @@ target_link_libraries(myproject PRIVATE cli_engine)  # cli_engine is alias defin
 
 # `main.cpp`
 ```cpp
-#include "CLIEngine_core.hpp"
+#include "CLIEngine/core.hpp"
 
 int main()
 {
