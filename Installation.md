@@ -1,3 +1,5 @@
+![Version](https://img.shields.io/badge/Version-v0.4.1-blue)
+
 If you want to use `CLIEngine` in your (local) project:
 
 # `CMakeLists.txt`
@@ -10,7 +12,7 @@ project(MyProject LANGUAGES CXX)
 include(FetchContent)
 FetchContent_Declare(CLIEngine
     GIT_REPOSITORY https://github.com/Ootzk/CLIEngine.git
-    GIT_TAG v0.1.1
+    GIT_TAG v0.4.1
     GIT_PROGRESS TRUE
     GIT_SHALLOW TRUE
 )
