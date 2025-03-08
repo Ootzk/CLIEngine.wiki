@@ -4,7 +4,7 @@ Screen transition process works well in [`Screen` sample code](https://github.co
 However, the transition process seems to depend too much on the implementation of a particular screen.  
 This means, if the number of choices increases, the implementation will become more complex and maybe potentially buggy.
 
-`CLIEngine` provides abstraction of the total process of 'choose which screen to go to by your key input'.
+`CLIEngine` provides abstraction of the total process of 'choose one by your key input'.
 
 Let's design our new sample program, which is little bit more complex than previous sample.
 
@@ -48,3 +48,6 @@ int main()
 
 ![choices](https://github.com/user-attachments/assets/29f646e7-adcd-4660-bc42-0e19688a1d7f)
 
+# Reference
+
+If you want to see the high-level usage of templated `Choices`, see: 
